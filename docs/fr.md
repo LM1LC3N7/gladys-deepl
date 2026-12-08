@@ -92,3 +92,5 @@ statut ni `/data`. `/data` ne garde que les dates et nombres de caractères des
 dernières 24 heures, une pause éventuelle, et une empreinte de 8 bits d'une clé
 refusée. Les textes partent chez DeepL, selon les conditions de votre compte
 DeepL.
+
+DeepL et son logo sont des marques de DeepL SE. Cette intégration est non officielle, sans lien avec DeepL SE ni approuvée par DeepL SE.

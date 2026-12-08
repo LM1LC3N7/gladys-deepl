@@ -22,3 +22,5 @@ add retries and several dependencies (see `TODO.md`, Decisions).
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), the Gladys SDK.
+
+DeepL and its logo are trademarks of DeepL SE. This integration is unofficial and is not affiliated with, endorsed or sponsored by DeepL SE.

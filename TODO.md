@@ -74,3 +74,4 @@
   `prefer_` values never fail on a language without formality.
 - **Outputs**: the translation is cut to the 10,000 characters Gladys keeps
   (`truncated` says so); an unexpected detected-language code is not relayed.
+- 2026-12-08 — Logo: permitted; https://www.deepl.com/en/pro-license §8.3 even asks API users to show the DeepL logo or brand name next to processed content (to be dropped on DeepL's request), no logo ban; logo = https://static.deepl.com/img/logo/deepl-logo-blue.svg (logo of the site header); holder 'DeepL SE' read in the terms.

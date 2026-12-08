@@ -83,3 +83,5 @@ The text, the translation and the key are never written in the logs, the
 status nor `/data`. `/data` keeps only the dates and character counts of the
 last 24 hours, a possible pause, and an 8-bit fingerprint of a refused key.
 The texts go to DeepL, under the terms of your DeepL account.
+
+DeepL and its logo are trademarks of DeepL SE. This integration is unofficial and is not affiliated with, endorsed or sponsored by DeepL SE.

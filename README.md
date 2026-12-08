@@ -43,3 +43,5 @@ decisions and what remains to check.
 
 Apache-2.0 (see `LICENSE` and `THIRD_PARTY_NOTICES.md`). "DeepL" is a name of
 its owner, used only to say which service is called.
+
+DeepL and its logo are trademarks of DeepL SE. This integration is unofficial and is not affiliated with, endorsed or sponsored by DeepL SE.
