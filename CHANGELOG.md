@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of DeepL (with its trademark notice)
@@ -51,7 +53,8 @@ the notes of the version's GitHub Release.
   size refused by DeepL; the Retry-After of a 5xx respected; the button
   refused when it could no longer answer in time; no timer left after stop.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-deepl/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-deepl/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-deepl/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-deepl/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-deepl/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-deepl/releases/tag/v0.1.1
